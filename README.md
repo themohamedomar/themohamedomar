@@ -4,7 +4,7 @@
 
 I work blue team, end to end: I build detections, then try to break them. Most of my work starts with a raw log and ends with a written timeline someone can act on.
 
-Finishing a CS degree at Arab Open University in 2026. Open to SOC L2, detection engineering and DFIR roles.
+Graduated in Cybersecurity and Networks from Arab Open University (2022–2026). Looking for a SOC Tier 1 role, with detection engineering and DFIR as the direction I'm building toward.
 
 ---
 
