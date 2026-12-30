@@ -32,7 +32,7 @@ Graduated in Cybersecurity and Networks from Arab Open University (2022–2026).
 | **IRONWALL** | Network security build on Cisco equipment: segmentation, ACLs, hardening. | Cisco |
 | **IRONGATE** | Firewall lab on Huawei appliances, built with NTRA. | Huawei USG |
 
-Each repo carries its own README with the problem, the method and the result.
+Each repo carries its own README with the problem, the method and the result. The structures I use for those READMEs, and for technical write-ups, are in [templates](https://github.com/themohamedomar/templates).
 
 ---
 
